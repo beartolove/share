@@ -29,28 +29,28 @@
 </article><section class="panel" id="official-checks"><h2>本次來源核對｜官方來源網址</h2><p>核對日期：2026-11-28（Asia/Taipei）。本次透過官方網頁擷取與搜尋交叉核對；長篇回傳可能是摘要，不是全文逐字驗證、產品實機測試或 benchmark 重跑。下列「已取得」只限列出的內容，不能外推至全部功能、方案或帳戶。</p>
 <h3>已取得的官方敘述</h3>
 <ul>
-<li>**Hydrogen 與 Orchestrator：**官方文章描述 Carbon 規劃、Hydrogen 修改與測試，遇阻可再交回 Carbon。−24% 額度、+19% 速度是官方在 Terminal-Bench 4.1 的平均自報結果，成功率接近 Carbon；不是普遍保證，本次沒有重跑。圖卡原樣保留，數字的比較條件以原公告為準。
+<li><strong class="md-strong-red">Hydrogen 與 Orchestrator</strong>：官方文章描述 Carbon 規劃、Hydrogen 修改與測試，遇阻可再交回 Carbon。−24% 額度、+19% 速度是官方在 Terminal-Bench 4.1 的平均自報結果，成功率接近 Carbon；不是普遍保證，本次沒有重跑。圖卡原樣保留，數字的比較條件以原公告為準。
 <ul>
 <li>官方來源網址：<a target="_blank" rel="noopener" href="https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity">https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity</a></li>
 </ul>
 </li>
-<li>**Neon：**取得 Antigravity 官方部落格與 Google 模型公告，定位介於 Carbon 的長程高難度任務與 Hydrogen 的日常快速執行；Orchestrator 也可由 Neon 規劃、Hydrogen 執行。未將 API 規格、價格或排行混同 Antigravity 應用的額度與帳戶限制。
+<li><strong class="md-strong-red">Neon</strong>：取得 Antigravity 官方部落格與 Google 模型公告，定位介於 Carbon 的長程高難度任務與 Hydrogen 的日常快速執行；Orchestrator 也可由 Neon 規劃、Hydrogen 執行。未將 API 規格、價格或排行混同 Antigravity 應用的額度與帳戶限制。
 <ul>
 <li>官方來源網址：<a target="_blank" rel="noopener" href="https://antigravity.google/blog/gemini-4-neon-in-google-antigravity/">https://antigravity.google/blog/gemini-4-neon-in-google-antigravity/</a></li>
 <li>官方來源網址：<a target="_blank" rel="noopener" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/</a></li>
 </ul>
 </li>
-<li>**Subagent：**取得 Custom subagents，列出 research／browser／self 角色，以隔離的新上下文執行，不繼承主對話，任務簡報須自足。獨立並行是適用案例，不代表技術上絕無通訊能力；主代理仍須配置工具與權限。
+<li><strong class="md-strong-red">Subagent</strong>：取得 Custom subagents，列出 research／browser／self 角色，以隔離的新上下文執行，不繼承主對話，任務簡報須自足。獨立並行是適用案例，不代表技術上絕無通訊能力；主代理仍須配置工具與權限。
 <ul>
 <li>官方來源網址：<a target="_blank" rel="noopener" href="https://www.antigravity.google/docs/subagents">https://www.antigravity.google/docs/subagents</a></li>
 </ul>
 </li>
-<li>**Swarm：**取得共享看板、coordinator、named workers、verifier、monitor 的協作敘述；需分清檔案所有權、寫入責任與驗收。Swarm 頁寫 All plans，但斜線指令總覽寫 Pro／Ultra，兩處方案敘述不一致，故不保證全方案可用，請依帳戶、版本與最新文件確認。
+<li><strong class="md-strong-red">Swarm</strong>：取得共享看板、coordinator、named workers、verifier、monitor 的協作敘述；需分清檔案所有權、寫入責任與驗收。Swarm 頁寫 All plans，但斜線指令總覽寫 Pro／Ultra，兩處方案敘述不一致，故不保證全方案可用，請依帳戶、版本與最新文件確認。
 <ul>
 <li>官方來源網址：<a target="_blank" rel="noopener" href="https://antigravity.google/docs/swarm">https://antigravity.google/docs/swarm</a></li>
 </ul>
 </li>
-<li>**Dynamic Workflows：**取得 <code>/run-workflow</code>、以 Python 的 parallel()／pipeline() 組織工作、可背景執行與重用腳本等敘述。通常需核准腳本，但 Turbo 等預先允許設定可能不再提示；工作流 Agent 不自動看到其他 Agent 或腳本，提示需自足。批次 100 份是教學案例，不是本次執行。
+<li><strong class="md-strong-red">Dynamic Workflows</strong>：取得 <code>/run-workflow</code>、以 Python 的 parallel()／pipeline() 組織工作、可背景執行與重用腳本等敘述。通常需核准腳本，但 Turbo 等預先允許設定可能不再提示；工作流 Agent 不自動看到其他 Agent 或腳本，提示需自足。批次 100 份是教學案例，不是本次執行。
 <ul>
 <li>官方來源網址：<a target="_blank" rel="noopener" href="https://antigravity.google/docs/dynamic-workflows/">https://antigravity.google/docs/dynamic-workflows/</a></li>
 </ul>
@@ -58,23 +58,24 @@
 </ul>
 <h3>重要差異與尚未確認範圍</h3>
 <ul>
-<li>**第 5 圖 Argon「已移出選單」過早：**本次查閱官方模型可用性表仍列 Gemini 4 Argon，並註記「Scheduled for removal November 30, 2026」。以本次 2026-11-28 的查閱日期，應寫「預計 2026-11-30 移除」，不是已移除。圖卡保留原樣，請以此補註、帳戶選單與官方最新公告為準。不同方案的 Orchestrator 角色選擇亦非完全相同。
+<li><strong class="md-strong-red">第 5 圖 Argon「已移出選單」過早</strong>：本次查閱官方模型可用性表仍列 Gemini 4 Argon，並註記「Scheduled for removal November 30, 2026」。以本次 2026-11-28 的查閱日期，應寫「預計 2026-11-30 移除」，不是已移除。圖卡保留原樣，請以此補註、帳戶選單與官方最新公告為準。不同方案的 Orchestrator 角色選擇亦非完全相同。
 <ul>
 <li>官方來源網址：<a target="_blank" rel="noopener" href="https://antigravity.google/docs/models">https://antigravity.google/docs/models</a></li>
 </ul>
 </li>
-<li>**九個指令是教學挑選，不是全部指令：**總覽可找到原稿九個指令，但另有 <code>/run-workflow</code>、<code>/automation</code> 等；不同方案、app／CLI 及瀏覽器環境有條件差異。
+<li><strong class="md-strong-red">九個指令是教學挑選，不是全部指令</strong>：總覽可找到原稿九個指令，但另有 <code>/run-workflow</code>、<code>/automation</code> 等；不同方案、app／CLI 及瀏覽器環境有條件差異。
 <ul>
 <li>官方來源網址：<a target="_blank" rel="noopener" href="https://antigravity.google/docs/slash-commands">https://antigravity.google/docs/slash-commands</a></li>
 </ul>
 </li>
-<li>**四種工作環境是教學整理：**Get started 列出 desktop、agy CLI、IDE 及 Python SDK 等入口；Knowledge Work／Software Engineering 兩種 layout 可核對。圖卡選取三種用戶端＋Remote 模式，不是官方完整產品清單。<code>/docs/remote</code> 本次讀回 404，不代表 Remote 不存在；尚未取得對應的完整雲端執行說明，關機續跑仍僅歸因提供資料，不能把本機 Remote Control 當作雲端任務，本機遠端控制需要主機在線。
+<li><strong class="md-strong-red">四種工作環境</strong>：這是教學整理。Get started 列出 desktop、agy CLI、IDE 及 Python SDK 等入口；Knowledge Work／Software Engineering 兩種 layout 可核對。圖卡選取三種用戶端＋Remote 模式，不是官方完整產品清單。官方 Remote Agents 說明指出，任務在 Google 管理的隔離遠端環境執行，本機休眠或關閉瀏覽器仍可繼續；Web／CLI 要求符合條件的個人 Google 帳戶與 Pro／Ultra。Remote Control 則控制自己的 desktop／CLI 主機，主機必須保持開機、在線；兩者不能混用。
 <ul>
 <li>官方來源網址：<a target="_blank" rel="noopener" href="https://antigravity.google/docs">https://antigravity.google/docs</a></li>
-<li>提供的延伸路徑，本次 404：<a target="_blank" rel="noopener" href="https://antigravity.google/docs/remote">https://antigravity.google/docs/remote</a></li>
+<li>官方來源網址：<a target="_blank" rel="noopener" href="https://antigravity.google/docs/remote-agents">https://antigravity.google/docs/remote-agents</a></li>
+<li>官方來源網址：<a target="_blank" rel="noopener" href="https://antigravity.google/docs/remote-control">https://antigravity.google/docs/remote-control</a></li>
 </ul>
 </li>
-<li><strong class="md-strong-red">仍未逐項核實：</strong>「2.0」「2.35.1」、所有日期、開放範圍、價格與帳戶可用性，不能因部分官方頁面取得而全部背書。14 支影片僅為參考清單；地震資料筆數及創意案例未重現。無法取得或找不到公告不等於證明說法為假。</li>
+<li><strong class="md-strong-red">仍未逐項核實</strong>：「2.0」「2.35.1」、所有日期、開放範圍、價格與帳戶可用性，不能因部分官方頁面取得而全部背書。14 支影片僅為參考清單；地震資料筆數及創意案例未重現。無法取得或找不到公告不等於證明說法為假。</li>
 </ul>
 </section><section class="panel" id="sources"><h2>來源網址｜14 支 YouTube 參考</h2><p>14 支參考影片，依熊熊提供的清單與主題標籤列出；標籤不是本次擷取的官方影片標題。本次未逐支觀看、未取得其逐字稿。</p><h3>入門與操作</h3><ol><li>15 分鐘：操作、權限、費用與 Artifacts<br><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=sQ1oQFNlCAU">https://www.youtube.com/watch?v=sQ1oQFNlCAU</a></li><li>三種用戶端與九個指令<br><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=uG7IhR-uOJo">https://www.youtube.com/watch?v=uG7IhR-uOJo</a></li><li>英文完整教學<br><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=iDUhGEwyFIo">https://www.youtube.com/watch?v=iDUhGEwyFIo</a></li><li>2.35.1 更新<br><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=89h6YHn9a0U">https://www.youtube.com/watch?v=89h6YHn9a0U</a></li></ol><h3>模型選擇與編排</h3><ol><li>Hydrogen 效能、成本與 Orchestrator<br><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=HhLqtmcGzkI">https://www.youtube.com/watch?v=HhLqtmcGzkI</a></li><li>Gemini 4 與 Claude 對照<br><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=aH627weoTtA">https://www.youtube.com/watch?v=aH627weoTtA</a></li><li>雙盲與思考檔位<br><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=NSqe6IY1gOc">https://www.youtube.com/watch?v=NSqe6IY1gOc</a></li><li>模型怎麼選<br><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=OFeekNABVxQ">https://www.youtube.com/watch?v=OFeekNABVxQ</a></li></ol><h3>多 Agent 協作</h3><ol><li>協作架構<br><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=3R9OzWHqnYI">https://www.youtube.com/watch?v=3R9OzWHqnYI</a></li><li>子代理<br><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=xSeQ-O2TQbE">https://www.youtube.com/watch?v=xSeQ-O2TQbE</a></li><li>Orchestrator vs. Swarm<br><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=iidO-ue8_DM">https://www.youtube.com/watch?v=iidO-ue8_DM</a></li><li>Neon Swarm<br><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=5aoKuKkp_0Q">https://www.youtube.com/watch?v=5aoKuKkp_0Q</a></li></ol><h3>創意應用</h3><ol><li>36 年、7 萬筆地震案例<br><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=AB3mBFUOFk4">https://www.youtube.com/watch?v=AB3mBFUOFk4</a></li><li>Neon 創意案例<br><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=6SlDIcTxLyA">https://www.youtube.com/watch?v=6SlDIcTxLyA</a></li></ol></section><section class="panel"><h2>提供內容整理｜10 頁原始規劃</h2><p>以下保留原始規劃敘述供回查，不代表逐項查證。原稿尾端的生成狀態屬當時規劃紀錄；本頁已加入完整 10 圖。原始 bytes 請見提供內容 TXT。</p><details><summary>展開提供大綱（連結去除追蹤參數）</summary><h1><strong class="md-strong-red">Google Antigravity 2.0：從 AI 助手走向 AI 工作團隊</strong></h1>
 <p><strong class="md-strong-red">2026 年 10～11 月重大功能更新與實作應用</strong></p>
